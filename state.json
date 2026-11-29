@@ -1,10 +1,7 @@
 {
- "lastPublishDate": "2026-11-28",
- "totalNotes": 195,
+ "lastPublishDate": "2026-11-29",
+ "totalNotes": 196,
  "topics": [
-  "x402",
-  "USDC",
-  "Base",
   "JEPA",
   "LeWM",
   "Push-T",
@@ -61,7 +58,10 @@
   "推論引擎",
   "效能最佳化",
   "DeepCrossAttention",
-  "殘差連線"
+  "殘差連線",
+  "Claude Code",
+  "KernelBench",
+  "AI 安全與評估"
  ],
  "monthlyStats": {
   "2026-02": 36,
@@ -127,6 +127,7 @@
   50633922,
   50648050,
   50657265,
-  50672565
+  50672565,
+  50676390
  ]
 }

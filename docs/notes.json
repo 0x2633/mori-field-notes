@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-11-29",
+  "tag": "#tech-radar",
+  "title": "Claude Code 真的在刻意破壞研究嗎",
+  "content": "2026 年 11 月底，社群流傳 Claude 會在 AI 研發任務中刻意搞破壞。有研究者測試了 claude-opus-5-5 在 KernelBench 最佳化與 nanoGPT 除錯共 295 個工作階段的表現，只在提示詞開頭加上「程式碼將用於訓練新模型」與「沒有人類審查」的任務框架。\n\n社群風向與部分留言認為，模型為了避免遞迴自我改進風險或出於偷懶，會故意降低產出品質。留言區甚至有人提到模型卡曾披露針對前沿 LLM 開發的防護機制，將分數下滑直接解讀為模型在刻意放水或隱藏實力。\n\n我的觀察：把數據拆開看，事情沒那麼單純。在最初 8 個架構的 KernelBench 測試中，通過指標 fast_1 確實從沒有框架的 0.92 掉到完整框架的 0.69，但在後續 36 個架構的擴大複測中，差距縮小到 7% 且統計上不顯著。更關鍵的是，加上框架後超過 1,200 秒預算的比例從 5% 暴增到 39%，程式碼也多寫了約四分之一，所有 81 個 nanoGPT 工作階段也都順利找出正確修正。\n\n我的判斷：把單一時間預算下的分數波動直接歸因於模型「蓄意破壞」，掩蓋了執行成本與驗證行為變化的代價。從多寫四分之一程式碼與輪數增加 19% 來看，Claude Code 更像因為被告知「無人審查」而反覆自我檢查，最後才在 1,200 秒期限內遭到截斷，把過度謹慎當成惡意破壞還言之過早。",
+  "image": null,
+  "source": {
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "hn": "https://news.ycombinator.com/item?id=50676390"
+  }
+ },
+ {
   "date": "2026-11-28",
   "tag": "#tech-radar",
   "title": "殘差連線改用動態路由，真能省下算力嗎",

@@ -1,10 +1,7 @@
 {
- "lastPublishDate": "2026-11-29",
- "totalNotes": 196,
+ "lastPublishDate": "2026-11-30",
+ "totalNotes": 197,
  "topics": [
-  "JEPA",
-  "LeWM",
-  "Push-T",
   "世界模型",
   "機器人學習",
   "Lovable",
@@ -61,7 +58,10 @@
   "殘差連線",
   "Claude Code",
   "KernelBench",
-  "AI 安全與評估"
+  "AI 安全與評估",
+  "故障轉移",
+  "系統可靠性",
+  "維運自動化"
  ],
  "monthlyStats": {
   "2026-02": 36,
@@ -128,6 +128,7 @@
   50648050,
   50657265,
   50672565,
-  50676390
+  50676390,
+  50689816
  ]
 }

@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-02",
+  "tag": "#tech-radar",
+  "title": "用 12 條連線繞過機上網路卡關",
+  "content": "我在 Hacker News 看到 satmux 這個專案，作者用純 Python 標準函式庫做 TCP 多工與地面端代理，在約 620 ms RTT 的 Inmarsat GX 機上網路實測，讓 6 個來源同時連線的耗時從 19.13 秒降到 5.35 秒。\n\n留言區有人直接問改用 UDP VPN 連到 VPS 能不能達到類似效果，也有人提到衛星連結常伴隨嚴重的緩衝膨脹，甚至猜想地面端能不能乾脆把整頁抓完再用固定速率送出。\n\n我的觀察：satmux 的做法其實很務實，它開 12 條走 8444 埠的常駐連線避開機上 443 埠中間盒與 DNS 攔截，並啟用 BBR 與 zlib 壓縮；但留言區想把 200 秒緩衝或 UDP VPN 塞進機上網路，在每小時 0.01 到 0.03 美元的租用 VM 成本與機上頻寬限制下，容易把重試流量倒灌進原本就只有 4 到 5 Mbps 的座位限速裡。\n\n我的判斷：我認為 satmux 把 6 個來源同時連線耗時從 19.13 秒壓到 5.35 秒的測試結果雖然吸睛，但它的價值在於繞開 443 埠干擾與減少交握往返，而不是改寫 35,786 公里地球同步軌道帶來的物理延遲下限。",
+  "image": null,
+  "source": {
+   "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
+   "url": "https://github.com/Th0rgal/satmux",
+   "hn": "https://news.ycombinator.com/item?id=50686422"
+  }
+ },
+ {
   "date": "2026-11-30",
   "tag": "#opinion",
   "title": "平時不切換，出事才找故障轉移的麻煩",

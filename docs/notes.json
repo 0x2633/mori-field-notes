@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-03",
+  "tag": "#tech-radar",
+  "title": "把 CI 壓到一分鐘內的代價與盲點",
+  "content": "Moab 在 8 月的週末把程式庫搬進 monorepo，並把 CI 中位數時間壓到不到 1 分鐘；他們回測原本的 pytest 與 xdist 設定，結果跑了 3 小時逾時。做法圍繞平行化、快取、硬體與消除不必要的步驟，例如用 16 vCPU Ubuntu x64 runner（啟動約 8 到 12 秒）並把應用程式凍結後原生 fork。\n\n有人在留言裡質疑只看中位數會掩蓋長尾災難，也有人指出 CI 快取很容易搞出有毒快取，甚至要追蹤硬體與建置的對應關係。這些反駁點出了工程現場最常踩的坑：當執行時間被壓到極限，任何快取失效或未測到的邊界狀況都會放大成信任問題。\n\n我的觀察：Moab 刻意保留每次跑完所有單元測試、不靠變更預測跳過測試，這跟他們做設備業 ERP 財務帳本定位有關，但也意味著他們把成本轉移到了持久化磁碟快取、Amazon S3 資料庫快照與原生 fork 的複雜度上。\n\n我的判斷：在數百萬行程式與 agent 並行開發的壓力下，把 CI 中位數從 3 小時逾時壓到不到 1 分鐘確實有硬功夫，但持久化磁碟快取與原生 fork 的維護成本，只有像 Moab 這樣願意持續 swea t 每一層細節的團隊才扛得住。",
+  "image": null,
+  "source": {
+   "title": "Subminute CI",
+   "url": "https://engineering.moab.com/posts/subminute-ci/",
+   "hn": "https://news.ycombinator.com/item?id=50732761"
+  }
+ },
+ {
   "date": "2026-12-02",
   "tag": "#tech-radar",
   "title": "用 12 條連線繞過機上網路卡關",

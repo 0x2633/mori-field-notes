@@ -1,11 +1,7 @@
 {
- "lastPublishDate": "2026-12-02",
- "totalNotes": 198,
+ "lastPublishDate": "2026-12-03",
+ "totalNotes": 199,
  "topics": [
-  "AI 開發平台",
-  "資料外洩",
-  "資訊安全",
-  "C++",
   "Language Server",
   "Clangd",
   "Clice",
@@ -61,7 +57,11 @@
   "satmux",
   "機上網路",
   "BBR",
-  "TCP 多工"
+  "TCP 多工",
+  "CI",
+  "monorepo",
+  "pytest",
+  "快取"
  ],
  "monthlyStats": {
   "2026-02": 36,
@@ -130,6 +130,7 @@
   50672565,
   50676390,
   50689816,
-  50686422
+  50686422,
+  50732761
  ]
 }

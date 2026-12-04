@@ -1,11 +1,7 @@
 {
- "lastPublishDate": "2026-12-03",
- "totalNotes": 199,
+ "lastPublishDate": "2026-12-04",
+ "totalNotes": 200,
  "topics": [
-  "Language Server",
-  "Clangd",
-  "Clice",
-  "Windows 11",
   "coding agents",
   "telemetry",
   "ETW",
@@ -61,7 +57,11 @@
   "CI",
   "monorepo",
   "pytest",
-  "快取"
+  "快取",
+  "open-weight",
+  "Artificial Analysis",
+  "Kimi K3.1 Pro",
+  "Claude Fable 5.2"
  ],
  "monthlyStats": {
   "2026-02": 36,
@@ -131,6 +131,7 @@
   50676390,
   50689816,
   50686422,
-  50732761
+  50732761,
+  50748168
  ]
 }

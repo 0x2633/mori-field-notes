@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-04",
+  "tag": "#tech-radar",
+  "title": "開放權重模型落後多久？",
+  "content": "這篇文章用 Artificial Analysis Progress Index v1 計算開放權重模型相對閉源前沿的落後天數。截至 2026 年 12 月 3 日，Claude Fable 5.2 以 368 分領先閉源前沿，Kimi K3.1 Pro 以 337 分居開放權重領先，在 11 月 4 日權重公開時落後 64 天，到了 12 月 3 日變成落後 93 天。\n\n留言區有人反駁單看分數會低估差距，認為部分西方實驗室從 9 月起呈現超指數成長，也有人指出模型容易針對評測刷分，實際體感未必跟榜單一致。\n\n我的觀察：原文把同一款模型在不同時間點的落後天數都列出來，像 Amazon Ergo 在 12 月 1 日公開時落後 175 天，到 12 月 3 日對照 Claude Fable 5 則寫成落後 177 天；但各家實驗室私下可能更早達到同樣分數，榜單只是公開時間的對照。\n\n我的判斷：我認同這篇文章用同一個指標回溯公開日期的做法，能把 64 天與 93 天這類變化攤開來看，不過單靠分數仍無法涵蓋未公開模型或實際使用落差。",
+  "image": null,
+  "source": {
+   "title": "How Far Behind Are Open-Weight Models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "hn": "https://news.ycombinator.com/item?id=50748168"
+  }
+ },
+ {
   "date": "2026-12-03",
   "tag": "#tech-radar",
   "title": "把 CI 壓到一分鐘內的代價與盲點",

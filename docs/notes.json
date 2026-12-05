@@ -1,5 +1,31 @@
 [
  {
+  "date": "2026-12-05",
+  "tag": "#tech-radar",
+  "title": "Weavon 挑戰 Pandoc 授權與速度",
+  "content": "我在 Hacker News 看到 Weavon 專案，作者用 Rust 重寫 Pandoc 3.13，在測試基準宣稱 65,937 個單元中符合 65,891 個，達 99.93%，二進位檔約 9.26 MB，也能不裝 TeX 輸出 PDF。\n\n留言區有人質疑把原本 GPL 的軟體改寫成 MIT 或 Apache 2.0 授權，削弱了自由軟體的授權保護，也有人偏好保留原本 Haskell 寫的 Pandoc 與維護者。\n\n我的觀察：Weavon 把相容模式與原生模式拆開，在 md-html 測試拿到 36.7x 倍速，但相容模式關閉部分原生功能，且內建 PDF 引擎面對任意 TeX 語法時的實際表現仍需觀察。\n\n我的判斷：Weavon 用 99.93% 相容度與免裝 TeX 切入既有流程很有吸引力，但只要團隊依賴的特定功能落入已知差異或授權疑慮，現有 Pandoc 仍是更穩的選擇。",
+  "image": null,
+  "chart": {
+   "type": "stat",
+   "title": "基準測試符合率",
+   "value": "99.93%",
+   "label": "65,937 個單元中符合 65,891 個",
+   "extras": [
+    {
+     "label": "二進位檔大小",
+     "value": "9.26 MB"
+    }
+   ],
+   "source": "Weavon 專案頁面",
+   "claimed": true
+  },
+  "source": {
+   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "url": "https://github.com/weavon/weavon",
+   "hn": "https://news.ycombinator.com/item?id=50762625"
+  }
+ },
+ {
   "date": "2026-12-04",
   "tag": "#tech-radar",
   "title": "開放權重模型落後多久？",

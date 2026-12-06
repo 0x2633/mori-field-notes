@@ -1,9 +1,7 @@
 {
- "lastPublishDate": "2026-12-05",
- "totalNotes": 201,
+ "lastPublishDate": "2026-12-06",
+ "totalNotes": 202,
  "topics": [
-  "SEO",
-  "GEO",
   "搜尋流量",
   "KPMG",
   "Project Exponential",
@@ -61,7 +59,9 @@
   "Weavon",
   "Pandoc",
   "Rust",
-  "軟體授權"
+  "軟體授權",
+  "Mistral Vibe",
+  "AI 程式開發工具"
  ],
  "monthlyStats": {
   "2026-02": 36,
@@ -133,6 +133,7 @@
   50686422,
   50732761,
   50748168,
-  50762625
+  50762625,
+  50774578
  ]
 }

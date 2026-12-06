@@ -1,5 +1,36 @@
 [
  {
+  "date": "2026-12-06",
+  "tag": "#tech-radar",
+  "title": "從 Le Chat 改名而來的 Mistral Vibe，實戰力與定價拆解",
+  "content": "Mistral 推出主打大型程式碼庫的程式 agent 產品 Mistral Vibe，取代原有的 Le Chat。官方頁面展示了一段修補 EC2 服務漏洞的示範，宣稱能執行 7 個動作修改 3 個檔案、新增 104 行程式並通過 61 項測試，同時開出個人 Pro 方案每月 14.99 美元、團隊版每人每月 24.99 美元的價格。\n\n支持者與部分歐洲開發者認為，在歐洲伺服器託管的模型與工具能擺脫對美國廠商的依賴，且一般開發工作並不需要最頂尖的模型能力。這派看法主張，只要有免費一個月試用與歐盟資料落地選項，Mistral Vibe 搭配其自有或託管的模型就足以應付日常需求。\n\n我的觀察：官方產品頁把重點放在長週期任務與企業資料主權，但實測留言卻揭露了另一面。有使用者拿 VS Code 擴充套件與 Claude Code 跑相同任務後指出，其執行框架相當陽春，且多數程式任務的品質仍與頂尖模型有落差。更關鍵的是，這其實是將 Le Chat 重新包裝成開發工具，並伴隨近期切斷第三方開發框架支援的動作。\n\n我的判斷：Mistral Vibe 以每月 14.99 美元的定價與歐洲本地託管切入市場確實有其地緣優勢，但它本質上更像是 Le Chat 的品牌重塑與封閉生態策略。在框架功能仍顯陽春、示範案例又偏重標準安全修補的情況下，開發者若為此放棄成熟的第三方工具鏈，短期內恐怕得承受生產力折損。",
+  "image": null,
+  "chart": {
+   "type": "bars",
+   "title": "Mistral Vibe 訂閱定價比較（美元/月）",
+   "items": [
+    {
+     "label": "Pro 個人方案",
+     "value": 14.99,
+     "display": "$14.99"
+    },
+    {
+     "label": "Team 團隊方案（每人）",
+     "value": 24.99,
+     "display": "$24.99"
+    }
+   ],
+   "extras": [],
+   "source": "Mistral Vibe 官方網站",
+   "claimed": true
+  },
+  "source": {
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "hn": "https://news.ycombinator.com/item?id=50774578"
+  }
+ },
+ {
   "date": "2026-12-05",
   "tag": "#tech-radar",
   "title": "Weavon 挑戰 Pandoc 授權與速度",

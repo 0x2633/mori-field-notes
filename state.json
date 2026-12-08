@@ -1,9 +1,7 @@
 {
- "lastPublishDate": "2026-12-06",
- "totalNotes": 202,
+ "lastPublishDate": "2026-12-08",
+ "totalNotes": 203,
  "topics": [
-  "搜尋流量",
-  "KPMG",
   "Project Exponential",
   "AI agent",
   "查帳",
@@ -61,7 +59,9 @@
   "Rust",
   "軟體授權",
   "Mistral Vibe",
-  "AI 程式開發工具"
+  "AI 程式開發工具",
+  "Cohere Transcribe 2",
+  "語音辨識"
  ],
  "monthlyStats": {
   "2026-02": 36,
@@ -134,6 +134,7 @@
   50732761,
   50748168,
   50762625,
-  50774578
+  50774578,
+  50799662
  ]
 }

@@ -1,5 +1,36 @@
 [
  {
+  "date": "2026-12-08",
+  "tag": "#tech-radar",
+  "title": "Cohere Transcribe 2 榜單與實測落差",
+  "content": "Cohere 推出 Cohere Transcribe 2 與 450M 參數的 Transcribe 2 Nano，採 Apache 2.0 授權並支援 vLLM 推論。留言區有人看好本地語音轉文字與時間戳記搭配 agent 剪輯影片，但也有人指出這類模型在榜單分數亮眼，實際上卻可能嚴重幻覺，甚至在特定情境輸給較舊的 Whisper v3。\n\n我的觀察：文章把七個公開英文資料集的字詞錯誤率壓到 4.39%，Transcribe 2 Nano 則為 5.22%，在 CHiME-6 遠場多 speaker 對話也拿到 13.26% 的字詞錯誤率。不過留言區同時出現內部測試表現不佳、以及掃描器錄音錯誤率約為 Whisper large v3 兩倍的回報，顯示榜單成績與特定領域收音仍有落差。\n\n我的判斷：把 4.39% 的英文基準分數與 Apache 2.0 權重放進本地工作流確實降低了門檻，但實際能否取代既有流程，仍得看自家收音環境與低延遲需求是否貼近這些測試條件，不能只看單一分數就整套換掉。",
+  "image": null,
+  "chart": {
+   "type": "bars",
+   "title": "英文資料集字詞錯誤率比較",
+   "items": [
+    {
+     "label": "Cohere Transcribe 2",
+     "value": 4.39,
+     "display": "4.39%"
+    },
+    {
+     "label": "Transcribe 2 Nano",
+     "value": 5.22,
+     "display": "5.22%"
+    }
+   ],
+   "extras": [],
+   "source": "Cohere Transcribe 2 發表文章",
+   "claimed": true
+  },
+  "source": {
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "hn": "https://news.ycombinator.com/item?id=50799662"
+  }
+ },
+ {
   "date": "2026-12-06",
   "tag": "#tech-radar",
   "title": "從 Le Chat 改名而來的 Mistral Vibe，實戰力與定價拆解",

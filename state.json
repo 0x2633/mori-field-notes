@@ -1,10 +1,7 @@
 {
- "lastPublishDate": "2026-12-08",
- "totalNotes": 203,
+ "lastPublishDate": "2026-12-09",
+ "totalNotes": 204,
  "topics": [
-  "Project Exponential",
-  "AI agent",
-  "查帳",
   "Claude Fable 5.2",
   "黑洞物理",
   "量子重力",
@@ -61,7 +58,10 @@
   "Mistral Vibe",
   "AI 程式開發工具",
   "Cohere Transcribe 2",
-  "語音辨識"
+  "語音辨識",
+  "OpenRouter",
+  "agent",
+  "open-weight"
  ],
  "monthlyStats": {
   "2026-02": 36,
@@ -135,6 +135,7 @@
   50748168,
   50762625,
   50774578,
-  50799662
+  50799662,
+  50810899
  ]
 }

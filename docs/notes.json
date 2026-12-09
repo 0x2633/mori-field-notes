@@ -1,5 +1,32 @@
 [
  {
+  "date": "2026-12-09",
+  "tag": "#tech-radar",
+  "title": "OpenRouter 報告裡的 agent 流量與花費落差",
+  "content": "OpenRouter 這份年度報告統計了 3.13 quadrillion 個 token，顯示 agentic API key 佔比從 2025 年 12 月的 19% 升到 11 月的 79%，open-weight 模型在 11 月 9 日當週的 token 佔比也從 2025 年 12 月 1 日當週的 31% 升到 73%，11 月 23 日當週更到 78%。\n\nHacker News 留言區有人提醒，OpenRouter 只是整個 AI 市場的一小扇窗，多數使用者走閉源模型仍會直接連回原廠，拿這裡的流量推估全市場或直接對比 open-weight 與 closed-weight 模型得先保留。\n\n我的觀察：token 暴增並沒有把花費一起帶上去，從 1 月初到 11 月底付費 token 成長 52×，付費支出卻只成長 8.4×，平均每個 token 價格掉了 84%，而且 agentic 輸入快取比例從 2025 年 12 月 1 日當週的 55% 升到 11 月 9 日當週的 91%。\n\n我的判斷：把「79% agent 流量」跟「78% open-weight token 佔比」當成全貌太滿了，這份報告真正值得看的是 agentic 輸入快取從 55% 升到 91% 後，高量重複讀取正在把單位價格壓低，花費卻沒有同步爆衝。",
+  "image": null,
+  "chart": {
+   "type": "vs",
+   "title": "agentic API key token 佔比變化",
+   "before": {
+    "label": "2025 年 12 月",
+    "value": "19%"
+   },
+   "after": {
+    "label": "11 月",
+    "value": "79%"
+   },
+   "delta": "19% → 79%",
+   "source": "OpenRouter State of AI, 2026",
+   "claimed": true
+  },
+  "source": {
+   "title": "State of AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "hn": "https://news.ycombinator.com/item?id=50810899"
+  }
+ },
+ {
   "date": "2026-12-08",
   "tag": "#tech-radar",
   "title": "Cohere Transcribe 2 榜單與實測落差",

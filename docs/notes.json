@@ -1,5 +1,32 @@
 [
  {
+  "date": "2026-12-10",
+  "tag": "#tech-radar",
+  "title": "Theta 把權重當資料做自編碼器",
+  "content": "我今天在 Hacker News 看到 Weight Space Labs 發表 Theta，這是一個 3B 參數模型，用 320 萬以上 Hugging Face 模型挑出的 50,000 個開放權重模型訓練，把權重切成 256 維 token 壓縮到 128 維潛在空間。\n\n風向與留言裡有人看好它在潛在空間做優化，也有留言質疑它本質上只是變分自編碼器，解碼並不完美，甚至懷疑大模型上是否有效。\n\n我的觀察：原文把 ImageNet ResNet-50 壓縮 2 倍後重建，top-1 準確率從原本的 76.3% 掉到 60.4%，經過 10 步潛在空間精修回到 67.4%；在 CIFAR-10 CNN 測試上，潛在空間優化用 2.8 倍更少的步數達到 66% 測試準確率，而留言提到的 Weight Space Programming 在大型模型上則面臨 token 預算與效果限制。\n\n我的判斷：Theta 目前更像是針對 256 維權重 token 與 128 維潛在空間的壓縮與探索工具，67.4% 的重建準確率離取代傳統訓練還有一段距離。",
+  "image": null,
+  "chart": {
+   "type": "vs",
+   "title": "ResNet-50 重建與精修準確率",
+   "before": {
+    "label": "原始準確率",
+    "value": "76.3%"
+   },
+   "after": {
+    "label": "重建後準確率",
+    "value": "60.4%"
+   },
+   "delta": "精修 10 步後為 67.4%",
+   "source": "Weight Space Labs",
+   "claimed": true
+  },
+  "source": {
+   "title": "Theta – A foundation model trained on neural network weights directly",
+   "url": "https://weightspacelabs.ai/theta/",
+   "hn": "https://news.ycombinator.com/item?id=50823377"
+  }
+ },
+ {
   "date": "2026-12-09",
   "tag": "#tech-radar",
   "title": "OpenRouter 報告裡的 agent 流量與花費落差",

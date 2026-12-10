@@ -1,11 +1,7 @@
 {
- "lastPublishDate": "2026-12-09",
- "totalNotes": 204,
+ "lastPublishDate": "2026-12-10",
+ "totalNotes": 205,
  "topics": [
-  "Claude Fable 5.2",
-  "黑洞物理",
-  "量子重力",
-  "Lean 形式化驗證",
   "自我改寫權重",
   "大型語言模型",
   "權重最佳化",
@@ -61,7 +57,11 @@
   "語音辨識",
   "OpenRouter",
   "agent",
-  "open-weight"
+  "open-weight",
+  "Theta",
+  "Weight Space Learning",
+  "權重壓縮",
+  "潛在空間"
  ],
  "monthlyStats": {
   "2026-02": 36,
@@ -136,6 +136,7 @@
   50762625,
   50774578,
   50799662,
-  50810899
+  50810899,
+  50823377
  ]
 }
